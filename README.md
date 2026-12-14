@@ -12,7 +12,8 @@
 | `index.html` | ตัวแอปทั้งหมด (HTML + CSS + JavaScript) ไม่ต้องติดตั้งอะไรเพิ่ม |
 | `run-tests.js` | ชุดทดสอบ regression รันด้วย Node ไม่ต้องติดตั้งแพ็กเกจ |
 | `fixture-honey-toffee-cake.txt` | สูตรทดสอบ (ไทย มี 2 ส่วน หัวข้อย่อย หมายเหตุ) |
-| `fixture-camille-entremets-abridged.txt` | สูตรทดสอบ (อังกฤษ 7 ส่วน) **ย่อขั้นตอนบางข้อ** ส่วนวัตถุดิบครบ |
+| `fixture-layered-entremets-synthetic.txt` | สูตรทดสอบ (อังกฤษ 7 ส่วน) **แต่งขึ้นเองสำหรับการทดสอบ** ไม่ได้คัดลอกจากสูตรของใคร ใช้ตรวจโครงสร้างสูตรหลายส่วน |
+| `github-workflow-test.yml` | ไฟล์ตั้งค่าให้ GitHub รันชุดทดสอบอัตโนมัติ (วางที่ `.github/workflows/test.yml`) |
 | `CHANGELOG.md` | ประวัติการเปลี่ยนแปลง |
 | `STATUS.md` | Base/Current version, Bug tracker, สถานะการทดสอบ, งานถัดไป |
 
@@ -32,9 +33,11 @@ node run-tests.js
 ต้องใช้ Node (ทดสอบแล้วกับเวอร์ชันที่ระบุใน STATUS.md) ผลที่ถูกต้องคือบรรทัดสุดท้ายแจ้ง `N passed, 0 failed`
 ชุดทดสอบนี้ตรวจ **การคำนวณและการนำเข้า** ไม่ตรวจหน้าตา ไม่ตรวจการแตะ/คีย์บอร์ดบน iPhone
 
+**หมายเหตุเรื่องข้อมูลทดสอบ:** `fixture-honey-toffee-cake.txt` เป็นสูตรของเจ้าของโครงการเอง ส่วน `fixture-layered-entremets-synthetic.txt` แต่งขึ้นเอง ห้ามนำสูตรที่มีลิขสิทธิ์ของผู้อื่นมาใส่เป็นข้อมูลทดสอบใน repo สาธารณะ
+
 ### ตั้งให้รันอัตโนมัติบน GitHub (ไม่บังคับ)
 
-สร้างไฟล์ `.github/workflows/test.yml` (พิมพ์ path นี้ตอนกด Add file → Create new file) แล้ววาง:
+สร้างไฟล์ `.github/workflows/test.yml` (พิมพ์ path นี้ตอนกด Add file → Create new file) แล้ววางเนื้อหาจาก `github-workflow-test.yml` หรือจากตัวอย่างนี้:
 
 ```yaml
 name: tests

@@ -1,0 +1,165 @@
+ORANGE HAZELNUT ENTREMETS
+
+Original recipe: Example Pastry School (invented test recipe)
+Yield: 6 cakes
+
+COMPOSITION
+
+* Crunch Base: 90 g (วงแหวนเส้นผ่านศูนย์กลาง 18 cm)
+* Vanilla Caramel Crémeux: 300 g (เส้นผ่านศูนย์กลาง 18 cm)
+* Orange Almond Sponge: 1,200 g (ถาด 60 × 40 cm แล้วตัดด้วยวงแหวน 6 นิ้ว)
+* Mandarin Confit: 200 g (วงแหวน 6 นิ้ว)
+* Orange Milk Chocolate Mousse: 420 g (เส้นผ่านศูนย์กลาง 16 cm)
+* Milk Glaze
+* Chocolate Spray
+* Gold Powder สำหรับตกแต่ง
+
+⸻
+
+1. HAZELNUT CRUNCH BASE
+
+Ingredients
+
+* Feuilletine 90 g
+* Milk Chocolate 40% 90 g
+* Hazelnut Paste 100% 80 g
+* Hazelnut Praline 70 g
+
+Method
+
+1. ละลาย Milk Chocolate
+2. เติม Hazelnut Paste และ Hazelnut Praline คนให้เข้ากัน
+3. ใส่ Feuilletine แล้วผสมให้เข้ากัน
+4. เกลี่ยลงในวงแหวนขนาด 18 cm
+
+⸻
+
+2. ORANGE ALMOND SPONGE
+
+Ingredients
+
+* Egg Whites 210 g
+* Sugar N1 250 g
+* Almond Powder 250 g
+* Flour T55 80 g
+* Cornstarch 4 g
+* Salt 3 g
+* Egg 360 g
+* Sugar N2 50 g
+* Butter 45 g
+* Orange Zest 10 g
+
+Method
+
+1. ตี Egg Whites กับ Sugar N1 จนตั้งยอดอ่อน
+2. ตี Egg กับ Sugar N2 ให้เข้ากัน
+3. ผสมสองส่วนเข้าด้วยกันอย่างระมัดระวัง
+4. อบที่ 165°C เป็นเวลา 9 + 9 นาที
+
+⸻
+
+3. VANILLA CARAMEL CRÉMEUX
+
+Ingredients
+
+* Sugar N1 190 g
+* Milk 560 g
+* Orange Zest 4 g
+* Vanilla Bean 2 g
+* Egg Yolk 85 g
+* Sugar N2 30 g
+* Cornstarch 44 g
+* Gelatin 200 Bloom 4 g
+* Butter 310 g
+* Salt 1 g
+* Orange Liqueur 40% 55 g
+
+Method
+
+1. ต้ม Milk แล้วใส่ Orange Zest และ Vanilla Bean แช่ไว้ 15 นาที
+2. ทำคาราเมลจาก Sugar N1 แล้วเติมของเหลวอุ่น
+
+⸻
+
+4. MANDARIN CONFIT
+
+Ingredients
+
+* Mandarin Puree 700 g
+* Sugar 55 g
+* NH Pectin 12 g
+* Lime Puree 11 g
+* Gelatin 200 Bloom 3 g
+
+Method
+
+1. อุ่น Mandarin Puree ในหม้อจนถึง 40°C
+
+⸻
+
+5. ORANGE MILK CHOCOLATE MOUSSE
+
+Ingredients
+
+* Cream 150 g
+* Milk 150 g
+* Orange Zest 6 g
+* Sugar 24 g
+* Egg Yolk 60 g
+* Milk Chocolate 40% 620 g
+* Cream 530 g
+* Orange Liqueur 40% 95 g
+* Gelatin 200 Bloom 10 g
+
+Method
+
+1. ต้ม Cream 150 g กับ Milk
+
+⸻
+
+6. MILK GLAZE
+
+Ingredients
+
+* Water 110 g
+* Sugar 220 g
+* Glucose Syrup 220 g
+* Condensed Milk 145 g
+* Gelatin 200 Bloom 14 g
+* Milk Chocolate 40% 220 g
+
+Method
+
+1. ต้ม Water, Sugar และ Glucose Syrup ถึง 103°C
+
+⸻
+
+7. CHOCOLATE SPRAY
+
+Ingredients
+
+* Milk Chocolate 40% 220 g
+* Cocoa Butter 220 g
+
+Method
+
+1. ปั่นส่วนผสมทั้งหมดให้เป็นเนื้อเดียวกัน
+
+⸻
+
+8. ASSEMBLY
+
+Method
+
+1. เตรียมวงแหวนขนาด 18 cm
+2. เกลี่ย Crunch Base ลงในวงแหวน
+
+LAYER COMPOSITION
+
+เรียงชั้นจากบนลงล่าง:
+
+1. Milk Glaze
+2. Orange Milk Chocolate Mousse
+3. Mandarin Confit
+
+Source: Example Pastry School, test recipe invented for this repository.

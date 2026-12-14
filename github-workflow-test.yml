@@ -1,0 +1,16 @@
+# วางไฟล์นี้ที่ .github/workflows/test.yml (Add file -> Create new file แล้วพิมพ์ path นั้นในช่องชื่อไฟล์)
+# รัน run-tests.js ทุกครั้งที่ push หรือเปิด pull request
+# ตรวจเวอร์ชันของ actions กับเอกสาร GitHub ก่อนใช้จริง
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node run-tests.js

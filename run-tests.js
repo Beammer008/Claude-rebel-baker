@@ -79,24 +79,34 @@ const near = (a, b, e = 0.01) => Math.abs(a - b) <= e;
   check('scale x2 doubles grams', near(rr.rows.find(x => x.id && x.g > 0).g, g0 * 2, 0.11));
 }
 
-// ---------- 2. CAMILLE ENTREMETS (English, numbered upper-case part headings, metadata, composition list) ----------
+// ---------- 2. LAYERED ENTREMETS (synthetic fixture: English, numbered upper-case part headings, metadata, composition list) ----------
 {
-  const a = boot(fx('fixture-camille-entremets-abridged.txt')); a.doImp();
+  const text = fx('fixture-layered-entremets-synthetic.txt');
+  // independent count of ingredient bullets (state machine, does not use app code)
+  let inIng = false, expectedRows = 0;
+  text.split('\n').forEach(l => {
+    const t = l.trim();
+    if (/^ingredients$/i.test(t)) inIng = true;
+    else if (/^method$/i.test(t) || /^\d+\.\s+[A-Z]/.test(t)) inIng = false;
+    else if (inIng && /^\*\s+.+\d/.test(t)) expectedRows++;
+  });
+  const a = boot(text); a.doImp();
   const { r, L } = a.S.rv;
-  check('camille: yield 4', r.pieces === 4, r.pieces);
-  check('camille: 7 parts with ingredients (incl. accented heading)', a.grps(r).length === 7 && a.grps(r).includes('Cointreau Caramel Crémeux'), a.grps(r));
-  check('camille: composition summary not imported as ingredients (47 real rows)', r.rows.length === 47, r.rows.length);
-  check('camille: assembly steps kept under their own heading', r.steps.includes('## Assembly'), r.steps.filter(x => /^##/.test(x)));
-  check('camille: source/metadata go to notes', /Original recipe/.test(r.note) && /Source:/.test(r.note));
-  check('camille: nothing leaked into steps', !r.steps.some(x => /Original recipe|COMPOSITION|^Source:|LAYER/.test(x)));
+  check('entremets: yield 6', r.pieces === 6, r.pieces);
+  check('entremets: 7 parts with ingredients (incl. accented heading)', a.grps(r).length === 7 && a.grps(r).includes('Vanilla Caramel Crémeux'), a.grps(r));
+  check('entremets: only real ingredient rows imported (composition summary skipped)', r.rows.length === expectedRows, { got: r.rows.length, expected: expectedRows });
+  check('entremets: assembly steps kept under their own heading', r.steps.includes('## Assembly'), r.steps.filter(x => /^##/.test(x)));
+  check('entremets: source/metadata go to notes', /Original recipe/.test(r.note) && /Source:/.test(r.note));
+  check('entremets: nothing leaked into steps', !r.steps.some(x => /Original recipe|COMPOSITION|^Source:|LAYER/.test(x)));
   ['Almond Powder', 'Vanilla Bean', 'Cocoa Butter', 'Condensed Milk', 'Milk Chocolate', 'Cream'].forEach(n =>
-    check('camille: "' + n + '" is NOT silently matched to a wrong library item', r.rows.filter(x => x.name === n).every(x => !x.id), r.rows.filter(x => x.name === n)));
+    check('entremets: "' + n + '" is NOT silently matched to a wrong library item', r.rows.filter(x => x.name === n).length > 0 && r.rows.filter(x => x.name === n).every(x => !x.id), r.rows.filter(x => x.name === n)));
   const n1 = r.rows.filter(x => x.prep === 'N1'), n2 = r.rows.filter(x => x.prep === 'N2');
-  check('camille: "Sugar N1/N2" -> sugar with N1/N2 tag', n1.length >= 2 && n2.length >= 2 && n1.every(x => x.id) && n2.every(x => x.id), { n1: n1.length, n2: n2.length });
-  check('camille: percentage becomes tag (Cointreau 60%)', r.rows.some(x => /^Cointreau/.test(x.name) && x.prep === '60%'));
-  check('camille: egg whites / yolk / whole egg all map to egg', r.rows.filter(x => x.part === 'w').length === 1 && r.rows.filter(x => x.part === 'y').length === 2);
+  check('entremets: "Sugar N1/N2" -> sugar with N1/N2 tag', n1.length >= 2 && n2.length >= 2 && n1.every(x => x.id) && n2.every(x => x.id), { n1: n1.length, n2: n2.length });
+  check('entremets: percentage becomes tag (Orange Liqueur 40%)', r.rows.some(x => /^Orange Liqueur/.test(x.name) && x.prep === '40%'));
+  check('entremets: egg whites / yolk / whole egg all map to egg', r.rows.filter(x => x.part === 'w').length === 1 && r.rows.filter(x => x.part === 'y').length === 2);
+  check('entremets: review lists the unmatched names', ['Almond Powder', 'Cocoa Butter', 'Vanilla Bean'].every(n => L.some(u => u.name === n)), L.map(u => u.name));
   a.confirmImp(); const rr = a.S.rec[0];
-  check('camille: after confirm every row has a library item', rr.rows.every(x => !x.name || x.id));
+  check('entremets: after confirm every row has a library item', rr.rows.every(x => !x.name || x.id));
 }
 
 // ---------- 3. Parser / units / matching ----------
